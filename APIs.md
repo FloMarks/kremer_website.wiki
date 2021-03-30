@@ -9,4 +9,7 @@ Nintendo:
 Steam:
 * https://steamcommunity.com/dev?l=german
 
+Epic Store:
+* https://dev.epicgames.com/docs/services/en-US/API/index.html
+
 
