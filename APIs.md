@@ -12,4 +12,6 @@ Steam:
 Epic Store:
 * https://dev.epicgames.com/docs/services/en-US/API/index.html
 
+Twitch:
+* https://dev.twitch.tv/docs/api/reference
 
