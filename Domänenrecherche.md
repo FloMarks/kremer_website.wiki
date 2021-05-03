@@ -8,6 +8,7 @@ Inhalt
 Design
 * Gibt es Farben die wir auf jeden Fall einsetzen sollen? 
 * Gibt es Fotos die du gerne einsetzen würdest?
+* Soll ein Logo eingesetzt werden? Wenn ja, gibt es bereits eins?
 * Gibt es weitere Ideen bezüglich der Gestaltung?
 
 
