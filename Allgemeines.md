@@ -3,4 +3,4 @@ Neuer Host: https://www.strato.de/apps/CustomerService?sessionID=6f92ac54f8218da
 Anmeldename: 76104605
 Psw: websmfloaaron
 
-50 Euro Hostingkosten für Simone
+50 Euro im Jahr Hostingkosten für Simone
