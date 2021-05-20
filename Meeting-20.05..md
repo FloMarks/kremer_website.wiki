@@ -1,0 +1,1 @@
+Informieren über Hosting Kosten (50 Euro im Jahr)
