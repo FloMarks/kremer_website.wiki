@@ -1,4 +1,4 @@
-Impressum: 
+# Impressum: 
 
 Wenn Zulassung benötigt —> den Namen und die Adresse der Aufsichtsbehörde + Link auf die Website der Behörde
 
@@ -15,6 +15,6 @@ Andere Plattformen brauchen auch Impressum:
 * Twitter
 * Facebook
 
-Datenschutz:
+# Datenschutz:
 
 Wenn sensible personenbezogene Daten erhoben werden (z.B. Kontaktformular)—> Vorgang in Datenschutzerklärung beschreiben
