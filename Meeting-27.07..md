@@ -1,10 +1,10 @@
 **Fragen zu Design**
 
-Option 1 oder 2 bei der Landing Page? Option 2 mit Menü
-Eigener Teil zur Beschreibung des Berufs? Sie guckt nochmal und gibt bescheid
-Jameda implementieren? Welche anderen Plattformen? Nein
-Mehr zu persönliches, willst du den teil überhaupt? Sie guckt nochmal und gibt bescheid
-Kontaktformular für einfachere Kontaktaufnahme? Ja
+* Option 1 oder 2 bei der Landing Page? Option 2 mit Menü
+* Eigener Teil zur Beschreibung des Berufs? Sie guckt nochmal und gibt bescheid
+* Jameda implementieren? Welche anderen Plattformen? Nein
+* Mehr zu persönliches, willst du den teil überhaupt? Sie guckt nochmal und gibt bescheid
+* Kontaktformular für einfachere Kontaktaufnahme? Ja
 
 
 **Änderungen:**
